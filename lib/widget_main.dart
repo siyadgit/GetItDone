@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:window_manager/legacy.dart';
 import 'package:window_manager/window_manager.dart';
 
 const cream = Color(0xFFF6E7CF);
